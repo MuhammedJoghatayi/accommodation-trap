@@ -2,7 +2,7 @@
 
 This repository contains the simulation code, saved numerical outputs, and figure-generation scripts for the manuscript:
 
-**The Accommodation Trap: An Attractor Model of Plasticity-Driven Persistence in Delusion-Like Fixation**
+**Attractor Accommodation: A Minimal Network Model of Plasticity-Driven Persistence After Focal Fixation**
 
 The repository is intended to support reproducibility of the manuscript’s main analyses, and figures.
 
