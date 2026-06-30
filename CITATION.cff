@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or generated outputs, please cite this archived release."
-title: "Accommodation Trap: Code and Simulation Outputs for an Attractor Model of Plasticity-Driven Persistence in Delusion-Like Fixation"
+title: "Accommodation Trap: Code and Simulation Outputs for Attractor Accommodation: A Minimal Network Model of Plasticity-Driven Persistence After Focal Fixation"
 type: software
 authors:
   - family-names: Joghatayi
