@@ -3,10 +3,9 @@ message: "If you use this code or generated outputs, please cite this archived r
 title: "Accommodation Trap: Code and Simulation Outputs for Attractor Accommodation: A Minimal Network Model of Plasticity-Driven Persistence After Focal Fixation"
 type: software
 authors:
-  - family-names: Joghatayi
-    given-names: Muhammed
-version: 1.1.0
-date-released: 2026-7-1
+  - family-names: "Joghatayi"
+    given-names: "Muhammed"
+version: "1.1.0"
+date-released: "2026-07-01"
 repository-code: "https://github.com/MuhammedJoghatayi/accommodation-trap"
-license: MIT
-doi: "10.5281/zenodo.20573655"
+license: "MIT"
