@@ -1,9 +1,9 @@
 """
 generate_figures.py — Render all main and supplementary figures.
 
-Reads results/results.pkl (produced by reproduce_paper.py) and writes 7
-figures to figures/: 6 main figures (Fig 1–6) and 1 supplementary
-(Fig S1). Each figure is written as both PDF (vector) and PNG (600 dpi).
+Reads results/results.pkl (produced by reproduce_paper.py) and writes 9
+figures to figures/: 8 main figures (Fig 1–8) and 1 supplementary
+(Fig S1). Each figure is written as EPS, PDF, and PNG (600 dpi for PNG).
 
 Aesthetic policy:
     - Muted scientific palette (burgundy, dark gray, muted blue, teal).
