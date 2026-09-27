@@ -4,7 +4,15 @@ This repository contains the simulation code, saved numerical outputs, and figur
 
 **Attractor Accommodation: A Minimal Network Model of Plasticity-Driven Persistence After Focal Fixation**
 
-The repository is intended to support reproducibility of the manuscript’s main analyses, and figures.
+The repository is intended to support reproducibility of the manuscript’s main analyses and figures.
+
+**Preprint:** [PsyArXiv, doi:10.31234/osf.io/ma748_v2](https://doi.org/10.31234/osf.io/ma748_v2) 
+
+**Code archive:** [Zenodo, doi:10.5281/zenodo.20573655](https://doi.org/10.5281/zenodo.20573655)
+
+![Weight-swap control and structural interpolation](figures/fig3_weight_swap_and_interpolation.png)
+
+*With the accommodated state fixed, substituting $W^{\mathrm{Original}}$ produced a 30/30 recovery, whereas retaining $W^{\mathrm{plastic}}$ produced a 0/30 recovery. The experimental manipulation was substitution of the weight matrix.*
 
 ---
 
@@ -19,6 +27,12 @@ python src/generate_figures.py
 ```
 
 After running both scripts, the `results/` directory contains the numerical results pickle and the `figures/` directory contains all main and supplementary figures.
+
+**Runtime.** The full numerical pipeline (`reproduce_paper.py`) took about 3.1 hours on the Windows machine that produced the committed results. To regenerate the figures only, skip it: `generate_figures.py` reads the committed `results/results.pkl` and finishes in under a minute.
+
+```bash
+python src/generate_figures.py
+```
 
 ---
 
@@ -65,7 +79,7 @@ accommodation-trap/
 |   |
 │   ├── fig8_sequential_clamping.eps
 │   ├── fig8_sequential_clamping.pdf
-│   ├── fig8_sequential_clamping.pdf
+│   ├── fig8_sequential_clamping.png
 |   |
 │   ├── figS1_weight_decay_robustness.eps
 │   ├── figS1_weight_decay_robustness.pdf
@@ -87,7 +101,7 @@ numpy >= 1.26
 matplotlib >= 3.7
 ```
 
-Exact pinned versions are in `requirements.txt`. The pipeline has been verified with Python 3.13 and NumPy 2.4.
+`requirements.txt` specifies minimum and maximum supported versions. The committed results were generated with Python 3.13.13 and NumPy 2.4.5.
 
 ```bash
 pip install -r requirements.txt
@@ -99,8 +113,10 @@ pip install -r requirements.txt
 
 ### Full pipeline
 
+Run from the repository root:
+
 ```bash
-python reproduce_paper.py
+python src/reproduce_paper.py
 ```
 
 Progress is printed to stdout and mirrored to `results/results.log` for later inspection.
@@ -142,16 +158,10 @@ metadata.json
 ### Generating figures
 
 ```bash
-python generate_figures.py
+python src/generate_figures.py
 ```
 
-Reads `results/results.pkl` and writes all main and supplementary figures to `figures/`, in PDF (vector), eps and PNG formats. 
-
----
-
-## Reproducibility notes
-
-Every analysis uses deterministic seeds via `np.random.RandomState(seed)`. Bit-for-bit reproducibility across machines requires matching NumPy version (see `requirements.txt`); results have been verified at NumPy 2.4. Asynchronous Hopfield updates select nodes from a per-seed RNG, so identical seeds produce identical update sequences.
+Reads `results/results.pkl` and writes all main and supplementary figures to `figures/`, in PDF (vector), eps and PNG formats.
 
 ---
 

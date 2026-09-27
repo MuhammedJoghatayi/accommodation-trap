@@ -241,7 +241,7 @@ def fig3_weight_swap_and_interpolation(R, output_dir):
     ax.scatter([0, 1], [rec_orig / 100, rec_plast / 100],
                s=90, color="black", marker="_", linewidths=2.5, zorder=5)
     ax.set_xticks([0, 1])
-    ax.set_xticklabels(["W^(original)", "W^(plastic)"])
+    ax.set_xticklabels([r"$W^{\mathrm{original}}$", r"$W^{\mathrm{plastic}}$"])
     ax.set_ylim(-0.15, 1.15)
     ax.set_yticks([0, 0.5, 1.0])
     ax.set_yticklabels(["Not\nrecovered", "", "Recovered"])
@@ -449,9 +449,9 @@ def fig7_capacity(R, output_dir):
     # Panel B: Weight-swap dissociation across loads
     ax = axes[0, 1]
     ax.bar(x - w/2, ws_orig,  width=w, color=C_DARKGRAY, alpha=0.85,
-           edgecolor="none", label="W^(original)")
+           edgecolor="none", label=r"$W^{\mathrm{original}}$")
     ax.bar(x + w/2, ws_plast, width=w, color=C_BURGUNDY, alpha=0.85,
-           edgecolor="none", label="W^(plastic)")
+           edgecolor="none", label=r"$W^{\mathrm{plastic}}$")
     for xi, (vo, vp) in zip(x, zip(ws_orig, ws_plast)):
         ax.text(xi - w/2, vo + 3, f"{vo:.0f}%", ha="center", va="bottom",
                 fontsize=8, color=C_DARKGRAY)
@@ -610,7 +610,7 @@ def figS1_weight_decay(R, output_dir):
     for x, r in zip([0, 1], ws_rates):
         ax.text(x, r + 3, f"{r:.0f}%", ha="center", va="bottom",
                 fontsize=10, color=C_DARKGRAY)
-    ax.set_xticks([0, 1]); ax.set_xticklabels(["W^(original)", "W^(plastic)"])
+    ax.set_xticks([0, 1]); ax.set_xticklabels([r"$W^{\mathrm{original}}$", r"$W^{\mathrm{plastic}}$"])
     ax.set_ylabel("Recovery rate (%)")
     ax.set_ylim(0, 115)
     panel_label(ax, "C")
