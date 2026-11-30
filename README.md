@@ -12,7 +12,7 @@ The repository is intended to support reproducibility of the manuscript’s main
 
 ![Weight-swap control and structural interpolation](figures/fig3_weight_swap_and_interpolation.png)
 
-*With the accommodated state fixed, substituting $W^{\mathrm{Original}}$ produced a 30/30 recovery, whereas retaining $W^{\mathrm{plastic}}$ produced a 0/30 recovery. The experimental manipulation was substitution of the weight matrix.*
+With the accommodated state fixed, substituting <i>W</i><sup>Original</sup> produced a 30/30 recovery, whereas retaining <i>W</i><sup>plastic</sup> produced a 0/30 recovery. The experimental manipulation was substitution of the weight matrix.
 
 ---
 
